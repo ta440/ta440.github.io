@@ -1,0 +1,12 @@
+---
+title: "Gusto: a toolkit for compatible finite element dynamical cores"
+collection: publications
+category: preprints
+permalink: /publication/2026-11-12_gusto
+excerpt: 'This paper describes the Gusto codebase, which is designed for rapid prototyping of compatible finite element methods for numerical weather and climate models'
+date: 2026-11-12
+venue: 'arxiv'
+paperurl: 'https://arxiv.org/abs/2611.17540'
+---
+
+Abstract: Gusto is a tool for rapid prototyping of new algorithms based on compatible finite element methods for discretising the fluid equations in the dynamical core of weather and climate models. In this context, the development of new algorithms typically follows a path that involves testing on a hierarchy of simpler equation sets sharing important features of the mathematical structure of the equation set solved by the dynamical core. Gusto provides compatible finite element spatial discretisations of the hierarchy of equation sets, along with a range of timestepping schemes. The code is modular so that different spatial and temporal discretisations can be combined and the same schemes can be applied to any of the equation sets. This facilitates fair comparison of the schemes and makes the extension of any algorithmic developments to the more complex equation sets more straightforward. In this paper we present Gusto to the community by describing the algorithms implemented in Gusto and showcasing their performance through a variety of test problems commonly used in numerical weather prediction.
