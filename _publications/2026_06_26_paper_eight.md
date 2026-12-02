@@ -1,5 +1,6 @@
 ---
 title: "A perfectly matched layer for damping vertically propagating waves in the compressible Boussinesq equations"
+authors: '**T. C. Andrews**, K. Duru and D. Lee'
 collection: publications
 category: preprints
 permalink: /publication/2026_06_26_paper_eight
