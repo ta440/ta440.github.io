@@ -1,5 +1,6 @@
 ---
 title: "Stability analyses of divergence and vorticity damping on gnomonic cubed-sphere grids"
+authors: '**T. C. Andrews** and C. Jablonowski'
 collection: publications
 category: articles
 permalink: /publication/2026-07-01_paper_five
