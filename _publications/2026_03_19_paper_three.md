@@ -2,11 +2,11 @@
 title: "A conservative, discontinuous Galerkin, tracer transport scheme using compatible finite elements"
 authors: '**T. C. Andrews** and T. M. Bendall'
 collection: publications
-category: preprints
+category: submitted
 permalink: /publication/2026-03-19_paper_three
 excerpt: 'This paper describes and tests a conservative transport scheme for scalar tracers using compatible finite elements.'
 date: 2026-03-19
-venue: 'arxiv'
+venue: 'Journal of Computational Physics'
 paperurl: 'https://arxiv.org/abs/2603.19075'
 ---
 

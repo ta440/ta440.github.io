@@ -77,9 +77,11 @@ author:
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
   articles:
-    title: 'Peer-Reviewed Articles'   
+    title: 'Peer-Reviewed Articles'
+  submitted:
+    title: 'Manuscripts in Review'
   phd_thesis:
-    title: 'PhD Thesis' 
+    title: 'PhD Thesis'
   preprints:
     title: 'Preprints'
 

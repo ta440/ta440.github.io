@@ -2,11 +2,11 @@
 title: "On the numerical representation of atmospheric Lamb waves in dynamical cores"
 authors: '**T. C. Andrews**, N. C. Forcone, N. H. Androski, O. K. Hughes and C. Jablonowski'
 collection: publications
-category: preprints
+category: submitted
 permalink: /publication/2026-11-13_lamb_waves
 excerpt: 'Exploring how dynamical cores represent atmospheric Lamb waves, including the impact of the upper boundary condition'
 date: 2026-11-13
-venue: 'arxiv'
+venue: 'Quarterly Journal of the Royal Meteorological Society'
 paperurl: 'https://arxiv.org/abs/2611.18902'
 ---
 
