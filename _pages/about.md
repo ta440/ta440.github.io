@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Kia Ora!"
+title: "Kia ora!"
 author_profile: true
 redirect_from: 
   - /about/
@@ -13,7 +13,7 @@ I was born in Croydon (outer London, United Kingdom), grew up in New Plymouth (N
 My current research group is the [Atmospheric and Dynamics Modelling Group](https://admg.engin.umich.edu/) at the University of Michigan, headed by Professor Christiane Jablonowski.
 I am also a code developer for Gusto ([Github](https://github.com/firedrakeproject/gusto), [website](https://www.firedrakeproject.org/gusto/)) a toolbox for solving geophysical fluid equations using compatible finite elements.
 
-P.S. [Kia Ora](https://en.wikipedia.org/wiki/Kia_ora) is a Maori greeting we use in New Zealand.
+P.S. [Kia ora](https://en.wikipedia.org/wiki/Kia_ora) is a te reo Māori greeting we use in New Zealand.
 
 ## Research Focuses:
 - Numerical modelling of geophysical fluid equations, specifically:
